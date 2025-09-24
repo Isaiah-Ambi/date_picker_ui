@@ -1,0 +1,38 @@
+
+.head {
+    /* width: fit-content; */
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 1px;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.button {
+    width: 15px;
+    right: 0;
+}
+
+.previous {
+    transform: rotate(180deg);
+    width: 15px;
+}
+
+.next {
+    width: 15px;
+}
+
+.main {
+    width: 150px;
+    
+}
+
+.month-year {
+    border: 2px solid rgb(0,0,0);
+}
+
+.date-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    border: 2px solid rgb(0, 0, 0);
+}
